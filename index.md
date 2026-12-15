@@ -21,3 +21,5 @@ I am also interested in quantitative research, statistical learning, and scienti
 ## [Publications]({{ '/publications/' | relative_url }})
 
 ## [Projects]({{ '/projects/' | relative_url }})
+
+[The Right Answer, for Less]({{ '/projects/right-for-less/' | relative_url }}) — Choosing a language model for each prompt
