@@ -19,4 +19,4 @@ Our team built a router that chooses among 11 language models for each prompt. O
 
 ## [MathInsight Arena](https://insight-arena.org/credit)
 
-In this project from USC’s FORTIS Lab, mathematicians ask AI models to propose new problems based on their research. They compare the proposals and judge which problems are worth pursuing.
+In this project from USC’s FORTIS Lab, AI models are asked to propose new problems based on existing mathematical research. The proposals are then compared and evaluated by mathematicians to determine which are worth pursuing.
