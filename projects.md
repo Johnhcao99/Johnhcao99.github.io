@@ -16,3 +16,7 @@ background: /assets/images/paris-panorama.jpg
 Our team built a router that chooses among 11 language models for each prompt. On 7,300 test prompts from RouterBench, it reduced recorded response costs by **37.66%** while achieving a mean score close to GPT-4’s.
 
 [Project details]({{ '/projects/right-for-less/' | relative_url }}) · [Slides (PDF)](https://0ada4d8c-c79a-4c34-ac13-e0af292bbc99.filesusr.com/ugd/5c6697_9d79e13c53504175a6d40e29d4095b03.pdf) · [GitHub repository](https://github.com/Erdos-Projects/fall-2026-right-for-less)
+
+## [MathInsight Arena](https://insight-arena.org/credit)
+
+In this project from USC’s FORTIS Lab, mathematicians ask AI models to propose new problems based on their research. They compare the proposals and judge which problems are worth pursuing.
