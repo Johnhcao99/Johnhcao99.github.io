@@ -5,7 +5,7 @@ permalink: /projects/
 background: /assets/images/paris-panorama.jpg
 ---
 
-[Home]({{ '/' | relative_url }}) · [Publications]({{ '/publications/' | relative_url }})
+[Home]({{ '/' | relative_url }}) · [Research]({{ '/publications/' | relative_url }})
 
 # Projects
 

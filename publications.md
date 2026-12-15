@@ -1,13 +1,20 @@
 ---
 layout: default
-title: Publications
+title: Research
 permalink: /publications/
 background: /assets/images/chicago-cloud-gate.jpg
 ---
 
 [Home]({{ '/' | relative_url }}) · [Projects]({{ '/projects/' | relative_url }})
 
-# Publications and Preprints
+## Research Interests
+
+- Compressible Navier–Stokes and Euler equations
+- Free-boundary problems and physical vacuum
+- Stability of expanding solutions
+- Self-gravitating fluid models
+
+## Publications and Preprints
 
 ### Published Articles
 
